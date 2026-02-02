@@ -1,36 +1,36 @@
-# Scout Documentation
+# Scout
 
-Welcome to Scout - an advanced domain reconnaissance tool with Telegram integration.
+Advanced domain reconnaissance tool with Telegram integration.
 
-## 📚 Documentation Index
+## Documentation Index
 
-| Document                             | Description                          |
-| ------------------------------------ | ------------------------------------ |
-| [README.md](README.md)               | This file - Overview and quick start |
-| [docs/USAGE.md](docs/USAGE.md)       | Complete usage guide with examples   |
-| [docs/FLAGS.md](docs/FLAGS.md)       | All command-line flags reference     |
-| [docs/TELEGRAM.md](docs/TELEGRAM.md) | Telegram setup and configuration     |
-| [docs/OUTPUT.md](docs/OUTPUT.md)     | Output formats and examples          |
+| Document                             | Description                  |
+| ------------------------------------ | ---------------------------- |
+| [README.md](README.md)               | Overview and installation    |
+| [docs/USAGE.md](docs/USAGE.md)       | Usage guide and examples     |
+| [docs/FLAGS.md](docs/FLAGS.md)       | Command-line flags reference |
+| [docs/TELEGRAM.md](docs/TELEGRAM.md) | Telegram configuration       |
+| [docs/OUTPUT.md](docs/OUTPUT.md)     | Output formats specification |
 
 ---
 
-## 🔍 What is Scout?
+## Overview
 
-Scout is a high-performance, multithreaded domain reconnaissance tool that:
+Scout is a multithreaded domain reconnaissance tool that provides:
 
-- Checks if domains/subdomains are alive
-- Detects web servers and technologies
-- Resolves IP addresses
-- Extracts page titles
-- Sends notifications via Telegram
-- Exports results in multiple formats
+- Domain and subdomain status verification
+- Web server and technology detection
+- IP address resolution
+- Page title extraction
+- Telegram notification integration
+- Multiple output format support
 
-## ⚡ Quick Start
+## Installation
 
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/scout.git
+git clone https://github.com/akshitsharma1/scout.git
 cd scout
 pip install -r requirements.txt
 ```
@@ -51,32 +51,32 @@ python scout.py -d example.com -v
 python scout.py -f domains.txt -l -tg
 ```
 
-## 📋 Requirements
+## Requirements
 
 - Python 3.6+
 - pycurl
 - requests
 
-## 🚀 Features at a Glance
+## Features
 
-| Feature          | Flag     | Description                  |
-| ---------------- | -------- | ---------------------------- |
-| Live Only        | `-l`     | Show only responding domains |
-| Server Detection | `-s`     | Show web server info         |
-| IP Resolution    | `-i`     | Resolve domain IPs           |
-| Page Titles      | `-p`     | Extract HTML titles          |
-| Tech Detection   | `--tech` | Detect technologies          |
-| Telegram         | `-tg`    | Send to Telegram             |
-| JSON Output      | `-j`     | Export as JSON               |
-| HTML Report      | `--html` | Generate HTML report         |
+| Feature              | Flag     | Description                  |
+| -------------------- | -------- | ---------------------------- |
+| Live Only            | `-l`     | Show only responding domains |
+| Server Detection     | `-s`     | Show web server information  |
+| IP Resolution        | `-i`     | Resolve domain IP addresses  |
+| Page Titles          | `-p`     | Extract HTML page titles     |
+| Technology Detection | `--tech` | Detect web technologies      |
+| Telegram Integration | `-tg`    | Send results to Telegram     |
+| JSON Export          | `-j`     | Export data as JSON          |
+| HTML Reports         | `--html` | Generate HTML reports        |
 
-## 📖 Next Steps
+## Documentation
 
-1. Read the [Usage Guide](docs/USAGE.md) for detailed examples
-2. Check [All Flags](docs/FLAGS.md) for complete reference
-3. Setup [Telegram Integration](docs/TELEGRAM.md)
-4. Learn about [Output Formats](docs/OUTPUT.md)
+1. [Usage Guide](docs/USAGE.md) - Detailed examples and workflows
+2. [Flags Reference](docs/FLAGS.md) - Complete command-line options
+3. [Telegram Setup](docs/TELEGRAM.md) - Notification configuration
+4. [Output Formats](docs/OUTPUT.md) - Data export options
 
-## 📜 License
+## License
 
 MIT License - See [LICENSE](LICENSE) file

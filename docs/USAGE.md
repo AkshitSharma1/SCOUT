@@ -1,7 +1,5 @@
 # Scout Usage Guide
 
-Complete guide for using Scout effectively.
-
 [← Back to README](../README.md) | [Flags Reference →](FLAGS.md)
 
 ---
@@ -114,7 +112,7 @@ python scout.py -f domains.txt -s -i -p -j results.json
 
 ### HTML Report (`--html`)
 
-Beautiful visual report:
+Generate HTML report:
 
 ```bash
 python scout.py -f domains.txt -s -i -p --html report.html
@@ -278,14 +276,14 @@ python scout.py -f endpoints.txt -l -q --status-codes 200 || exit 1
 
 ---
 
-## Tips
+## Notes
 
-1. **Start with `-l`** to only see live domains
-2. **Use `-q`** for clean output in pipelines
-3. **Add `-v`** when debugging issues
-4. **Use `-t 100`** for large scans on good networks
-5. **Export to JSON** for further processing
-6. **Enable Telegram** for long-running scans
+- Use `-l` flag to show only live domains
+- Use `-q` flag for clean output in pipelines
+- Use `-v` flag when debugging issues
+- Use `-t 100` for large scans on high-bandwidth networks
+- Export to JSON for programmatic processing
+- Enable Telegram for long-running scans
 
 ---
 

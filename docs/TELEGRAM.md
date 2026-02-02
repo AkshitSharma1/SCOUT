@@ -87,7 +87,7 @@ BotFather will respond with your bot token:
 2. Visit this URL (replace TOKEN):
 
 ```
-https://api.telegram.org/botYOUR_BOT_TOKEN/getUpdates
+https://api.telegram.org/YOUR_BOT_TOKEN/getUpdates
 ```
 
 3. Find `"chat":{"id":` in the response:
@@ -151,23 +151,23 @@ scout -f domains.txt -l -tg
 **Scan Start Message:**
 
 ```
-🔍 Scout Scan Started
+Scout Scan Started
 
-📊 Domains: 1500
-⏰ Time: 2026-02-02 10:30:00
-🖥️ Host: my-server
+Domains: 1500
+Time: 2026-02-02 10:30:00
+Host: my-server
 ```
 
 **Summary Message:**
 
 ```
-📊 Scout Scan Complete
+Scout Scan Complete
 
-✅ Live: 1250
-❌ Down: 250
-📝 Total: 1500
-⏱️ Duration: 45.32s
-🚀 Rate: 33.1 domains/sec
+Live: 1250
+Down: 250
+Total: 1500
+Duration: 45.32s
+Rate: 33.1 domains/sec
 ```
 
 ### Live Notifications (`--tg-live`)
@@ -181,13 +181,13 @@ scout -f domains.txt -l --tg-live
 **Per-Domain Message:**
 
 ```
-✅ https://example.com [200]
-   🖥️ Server: nginx/1.18.0
-   📍 IP: 93.184.216.34
-   ⏱️ Time: 0.23s
+https://example.com [200]
+   Server: nginx/1.18.0
+   IP: 93.184.216.34
+   Time: 0.23s
 ```
 
-**Warning:** For large scans, this generates many messages!
+**Note:** For large scans, this generates many messages.
 
 ### Summary Only (`--tg-summary`)
 
@@ -250,10 +250,10 @@ TELEGRAM_CHAT_ID = "YOUR_CHAT_ID_HERE"
 
 ### No Messages Received
 
-1. **Start the bot:** Send `/start` to your bot first
-2. **Check token:** Ensure no extra spaces
-3. **Check chat ID:** Verify it's correct
-4. **Test manually:**
+1. Start the bot: Send `/start` to your bot first
+2. Check token: Ensure no extra spaces
+3. Check chat ID: Verify it is correct
+4. Test manually:
 
 ```bash
 curl "https://api.telegram.org/botYOUR_TOKEN/sendMessage?chat_id=YOUR_CHAT_ID&text=test"
@@ -283,12 +283,6 @@ Telegram limits:
 For large scans, use `--tg-summary` instead of `--tg-live`.
 
 ---
-
-## Security Notes
-
-1. **Never share your bot token**
-2. **Don't commit tokens to git**
-3. **Use environment variables for production:**
 
 ```python
 import os

@@ -32,7 +32,7 @@ Output:
 ```
 [200] https://example.com
 [301] https://www.example.com
-[✗] https://dead.example.com - DOWN
+[DOWN] https://dead.example.com
 [403] https://private.example.com
 ```
 
