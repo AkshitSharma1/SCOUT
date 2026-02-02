@@ -1,0 +1,27 @@
+telegram:
+    bot_token: "YOUR_BOT_TOKEN_HERE"
+    chat_id: "YOUR_CHAT_ID_HERE"
+
+scan:
+    threads: 30
+    timeout: 10
+    retries: 2
+    follow_redirects: false
+
+output:
+    format: "txt"
+    directory: "./results"
+
+features:
+    server_detection: true
+    ip_resolution: false
+    title_extraction: false
+    tech_detection: false
+    ssl_info: false
+    timing: false
+
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+filters:
+    include_codes: []
+    exclude_codes: []
